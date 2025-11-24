@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Form</title>
+</head>
+<body>
+<main>
+        <h1>Online Shopping Order Form</h1>
+    <form action="Submit" method="post">
+        <!-- Customer ki Details -->
+         <fieldset>
+            <legend>Customer Details</legend><br>
+
+            <label for="Fullname">Full Name :</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter Your Name"><br><br>
+
+            <label for="email">Email : </label>
+            <input type="email" id="email" name="email" placeholder="liam@example.com" required>
+            <br><br>
+
+            <label for="phone">Phone : </label>
+            <input type="tel" id="phone" name="phone" placeholder="+91-xxxxxxxxxx">
+            <br><br>
+
+            <label for="address">Shipping address: </label><br>
+            <textarea id="address" name="address" rows="3" cols="40" placeholder="Your Shipping Address" required></textarea>      
+         </fieldset>
+
+         <br>
+
+        <!-- product ki details aur catrgory -->
+         <fieldset>
+            <legend>Products</legend>
+
+            <label for="category">Category: </label>
+
+            <select id="category" name="category" required>
+
+            <option value="">-- Choose category --</option>
+            <option value="electronics">Electronics</option>
+            <option value="clothing">Clothing</option>
+            <option value="home">Home & Kitchen</option>
+            <option value="books">Books</option>
+            <option value="toys">Toys & Games</option>
+
+            </select>
+            <br><br>
+
+            <label for="product">Product: </label>
+            <select id="product" name="product" required>
+            <option value="">-- Choose product --</option>
+            <option value="smartphone">Smartphone</option>
+            <option value="headphones">Headphones</option>
+            <option value="tshirt">T-Shirt</option>
+            <option value="mug">Coffee Mug</option>
+            <option value="novel">Novel</option>
+            </select>
+            <br><br>
+
+            <label for="quantity">Quantity: </label>
+            <input type="number" id="quantity" name="quantity" value="1" min="1" required>
+
+         </fieldset>
+
+         <br>
+
+         <fieldset>
+            <legend>Add-ons & Preferences</legend>
+
+            <input type="checkbox" id="giftwrap" name="addons" value="giftwrap">
+            <label for="giftwrap">Gift wrap</label>
+            <br>
+
+            <input type="checkbox" id="insure" name="addons" value="insurance">
+            <label for="insure">Shipping insurance</label>
+            <br>
+
+            <input type="checkbox" id="coupon" name="addons" value="applycoupon">
+            <label for="coupon">Apply coupon code</label>
+            <br><br>
+
+            <label for="couponcode">Coupon Code: </label>
+            <input type="text" id="couponcode" name="couponcode" placeholder="ABC123">
+
+         </fieldset>
+
+         <br>
+
+         <!-- Shipping speed option-->
+         <fieldset>
+            <legend>Shipping Speed</legend>
+
+            <input type="radio" id="standard" name="shipping" value="standard" checked>
+            <label for="standard">Standard (4-7 business days)</label>
+            <br>
+
+            <input type="radio" id="express" name="shipping" value="express">
+            <label for="express">Express (2-3 business days)</label>
+            <br>
+
+            <input type="radio" id="overnight" name="shipping" value="overnight">
+            <label for="overnight">Overnight (1 business day)</label>
+
+         </fieldset>
+
+         <br>
+
+        <!-- Payment method -->
+         <fieldset>
+            <legend>Payment</legend>
+
+            <label for="payment">Payment method: </label>
+
+            <select id="payment" name="payment" required>
+
+            <option value="">-- Choose payment --</option>
+            <option value="card">Credit / Debit Card</option>
+            <option value="upi">UPI</option>
+            <option value="cod">Cash on Delivery</option>
+            <option value="paypal">PayPal</option>
+
+            </select>
+            <br><br> 
+
+            <!-- Card details -->
+            <label for="cardname">Name on card: </label>
+            <input type="text" id="cardname" name="cardname" placeholder="Name as on card">
+            <br><br>
+
+            <label for="cardnum">Card number: </label>
+            <input type="text" id="cardnum" name="cardnum" inputmode="numeric" placeholder="1234 5678 9012 3456">
+            <br><br>
+
+            <label for="expiry">Expiry (MM/YY): </label>
+            <input type="text" id="expiry" name="expiry" placeholder="MM/YY">
+            <br><br>
+
+
+            <label for="cvv">CVV: </label>
+            <input type="password" id="cvv" name="cvv" maxlength="4" placeholder="***">
+
+            </fieldset>
+
+            <br>
+
+        <!-- Order notes and hidden fields -->
+         <fieldset>
+            <legend>Order Notes</legend>
+            <label for="notes">Notes (gift message, delivery instructions, etc.):</label><br>
+            <br>
+            <textarea id="notes" name="notes" rows="4" cols="50" placeholder="Write any special instructions here..."></textarea>
+
+            <input type="hidden" name="store_id" value="STORE1234">
+            </fieldset>
+
+            <br>
+
+            <!-- button & actions -->
+            <button type="submit">Place Order</button>
+            <button type="reset">Reset</button>
+
+    </form>
+
+    <p><small>Note: If you have any special instructions, gift message, delivery timing preference, or custom request, please write them here. Our team will take care of your order with extra attention!</small></p>
+</main>
+
+<hr>
+<h1>Inline Css with Perplexity </h1>
+<hr>
+
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 40px 20px;">
+
+<main style="max-width: 900px; margin: 0 auto; background: white; border-radius: 15px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); overflow: hidden;">
+    <h1 style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px 30px; text-align: center; font-size: 2.5rem; letter-spacing: 1px; margin: 0; margin-bottom: 30px;">Online Shopping Order Form</h1>
+    
+    <form action="Submit" method="post" style="padding: 30px;">
+        <!-- Customer ki Details -->
+        <fieldset style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 25px; margin-bottom: 25px; background: #f8f9fa; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#667eea'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.1)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+            <legend style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 10px 20px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin-bottom: 15px;">Customer Details</legend>
+
+            <label for="Fullname" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Full Name :</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter Your Name" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+
+            <label for="email" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Email :</label>
+            <input type="email" id="email" name="email" placeholder="liam@example.com" required style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+
+            <label for="phone" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Phone :</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91-xxxxxxxxxx" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+
+            <label for="address" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Shipping address:</label>
+            <textarea id="address" name="address" rows="3" placeholder="Your Shipping Address" required style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white; resize: vertical; min-height: 90px;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'"></textarea>
+        </fieldset>
+
+        <!-- Product ki details aur category -->
+        <fieldset style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 25px; margin-bottom: 25px; background: #f8f9fa; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#667eea'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.1)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+            <legend style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 10px 20px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin-bottom: 15px;">Products</legend>
+
+            <label for="category" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Category:</label>
+            <select id="category" name="category" required style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+                <option value="">-- Choose category --</option>
+                <option value="electronics">Electronics</option>
+                <option value="clothing">Clothing</option>
+                <option value="home">Home & Kitchen</option>
+                <option value="books">Books</option>
+                <option value="toys">Toys & Games</option>
+            </select>
+
+            <label for="product" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Product:</label>
+            <select id="product" name="product" required style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+                <option value="">-- Choose product --</option>
+                <option value="smartphone">Smartphone</option>
+                <option value="headphones">Headphones</option>
+                <option value="tshirt">T-Shirt</option>
+                <option value="mug">Coffee Mug</option>
+                <option value="novel">Novel</option>
+            </select>
+
+            <label for="quantity" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" value="1" min="1" required style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+        </fieldset>
+
+        <!-- Add-ons & Preferences -->
+        <fieldset style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 25px; margin-bottom: 25px; background: #f8f9fa; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#667eea'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.1)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+            <legend style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 10px 20px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin-bottom: 15px;">Add-ons & Preferences</legend>
+
+            <div style="margin: 15px 0; padding: 10px; background: white; border-radius: 6px;">
+                <div style="margin: 12px 0; display: flex; align-items: center;">
+                    <input type="checkbox" id="giftwrap" name="addons" value="giftwrap" style="margin-right: 10px; width: 18px; height: 18px; cursor: pointer; accent-color: #667eea;">
+                    <label for="giftwrap" style="display: inline; margin: 10px 0; font-weight: 500; cursor: pointer; margin-bottom: 0; margin-top: 0;">Gift wrap</label>
+                </div>
+
+                <div style="margin: 12px 0; display: flex; align-items: center;">
+                    <input type="checkbox" id="insure" name="addons" value="insurance" style="margin-right: 10px; width: 18px; height: 18px; cursor: pointer; accent-color: #667eea;">
+                    <label for="insure" style="display: inline; margin: 10px 0; font-weight: 500; cursor: pointer; margin-bottom: 0; margin-top: 0;">Shipping insurance</label>
+                </div>
+
+                <div style="margin: 12px 0; display: flex; align-items: center;">
+                    <input type="checkbox" id="coupon" name="addons" value="applycoupon" style="margin-right: 10px; width: 18px; height: 18px; cursor: pointer; accent-color: #667eea;">
+                    <label for="coupon" style="display: inline; margin: 10px 0; font-weight: 500; cursor: pointer; margin-bottom: 0; margin-top: 0;">Apply coupon code</label>
+                </div>
+            </div>
+
+            <label for="couponcode" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Coupon Code:</label>
+            <input type="text" id="couponcode" name="couponcode" placeholder="ABC123" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+        </fieldset>
+
+        <!-- Shipping Speed -->
+        <fieldset style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 25px; margin-bottom: 25px; background: #f8f9fa; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#667eea'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.1)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+            <legend style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 10px 20px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin-bottom: 15px;">Shipping Speed</legend>
+
+            <div style="margin: 15px 0; padding: 10px; background: white; border-radius: 6px;">
+                <div style="margin: 12px 0; display: flex; align-items: center;">
+                    <input type="radio" id="standard" name="shipping" value="standard" checked style="margin-right: 10px; width: 18px; height: 18px; cursor: pointer; accent-color: #667eea;">
+                    <label for="standard" style="display: inline; margin: 10px 0; font-weight: 500; cursor: pointer; margin-bottom: 0; margin-top: 0;">Standard (4-7 business days)</label>
+                </div>
+
+                <div style="margin: 12px 0; display: flex; align-items: center;">
+                    <input type="radio" id="express" name="shipping" value="express" style="margin-right: 10px; width: 18px; height: 18px; cursor: pointer; accent-color: #667eea;">
+                    <label for="express" style="display: inline; margin: 10px 0; font-weight: 500; cursor: pointer; margin-bottom: 0; margin-top: 0;">Express (2-3 business days)</label>
+                </div>
+
+                <div style="margin: 12px 0; display: flex; align-items: center;">
+                    <input type="radio" id="overnight" name="shipping" value="overnight" style="margin-right: 10px; width: 18px; height: 18px; cursor: pointer; accent-color: #667eea;">
+                    <label for="overnight" style="display: inline; margin: 10px 0; font-weight: 500; cursor: pointer; margin-bottom: 0; margin-top: 0;">Overnight (1 business day)</label>
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- Payment -->
+        <fieldset style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 25px; margin-bottom: 25px; background: #f8f9fa; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#667eea'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.1)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+            <legend style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 10px 20px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin-bottom: 15px;">Payment</legend>
+
+            <label for="payment" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Payment method:</label>
+            <select id="payment" name="payment" required style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+                <option value="">-- Choose payment --</option>
+                <option value="card">Credit / Debit Card</option>
+                <option value="upi">UPI</option>
+                <option value="cod">Cash on Delivery</option>
+                <option value="paypal">PayPal</option>
+            </select>
+
+            <label for="cardname" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Name on card:</label>
+            <input type="text" id="cardname" name="cardname" placeholder="Name as on card" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+
+            <label for="cardnum" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Card number:</label>
+            <input type="text" id="cardnum" name="cardnum" inputmode="numeric" placeholder="1234 5678 9012 3456" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+
+            <label for="expiry" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Expiry (MM/YY):</label>
+            <input type="text" id="expiry" name="expiry" placeholder="MM/YY" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+
+            <label for="cvv" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">CVV:</label>
+            <input type="password" id="cvv" name="cvv" maxlength="4" placeholder="***" style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'">
+        </fieldset>
+
+        <!-- Order Notes -->
+        <fieldset style="border: 2px solid #e0e0e0; border-radius: 10px; padding: 25px; margin-bottom: 25px; background: #f8f9fa; transition: all 0.3s ease;" onmouseover="this.style.borderColor='#667eea'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.1)'" onmouseout="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+            <legend style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 10px 20px; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin-bottom: 15px;">Order Notes</legend>
+            
+            <label for="notes" style="display: block; margin-top: 15px; margin-bottom: 8px; font-weight: 600; color: #333; font-size: 0.95rem;">Notes (gift message, delivery instructions, etc.):</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Write any special instructions here..." style="width: 100%; padding: 12px 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 0.95rem; font-family: inherit; transition: all 0.3s ease; background: white; resize: vertical; min-height: 90px;" onfocus="this.style.borderColor='#667eea'; this.style.boxShadow='0 0 0 3px rgba(102, 126, 234, 0.1)'; this.style.background='#f0f4ff'" onblur="this.style.borderColor='#ddd'; this.style.boxShadow='none'; this.style.background='white'"></textarea>
+
+            <input type="hidden" name="store_id" value="STORE1234">
+        </fieldset>
+
+        <!-- Buttons -->
+        <button type="submit" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 14px 35px; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; margin-right: 15px; margin-top: 25px; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(102, 126, 234, 0.4)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 15px rgba(102, 126, 234, 0.3)'">Place Order</button>
+        
+        <button type="reset" style="background: #6c757d; color: white; padding: 14px 35px; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; margin-right: 15px; margin-top: 25px; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(108, 117, 125, 0.3);" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(108, 117, 125, 0.4)'; this.style.background='#5a6268'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 15px rgba(108, 117, 125, 0.3)'; this.style.background='#6c757d'">Reset</button>
+
+        <p style="display: block; margin-top: 30px; padding: 20px; background: #e7f3ff; border-left: 4px solid #667eea; color: #333; border-radius: 5px; font-size: 0.95rem; line-height: 1.6;"><small>Note: If you have any special instructions, gift message, delivery timing preference, or custom request, please write them here. Our team will take care of your order with extra attention!</small></p>
+    </form>
+</main>
+</body>
+
+<hr>
+<h1>Inline Css with ChatGPT</h1>
+<hr>
+
+<body style="font-family: Arial, sans-serif; background:#f1f3f6; margin:0; padding:0;">
+
+<main style="max-width: 700px; margin: 40px auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0px 5px 20px rgba(0,0,0,0.12);">
+
+    <h1 style="text-align:center; color:#2c3e50; letter-spacing:1px; margin-bottom:25px;">
+        Online Shopping Order Form
+    </h1>
+
+<form action="Submit" method="post">
+
+<!-- Customer Details -->
+<fieldset style="border:1px solid #d0d0d0; padding:20px; border-radius:10px; margin-bottom:25px; background:#fafafa;">
+    <legend style="padding:0 10px; color:#34495e; font-weight:bold;">Customer Details</legend>
+
+    <label>Full Name :</label><br>
+    <input type="text" placeholder="Enter Your Name" 
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+    
+    <label>Email :</label><br>
+    <input type="email" placeholder="liam@example.com" required
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+
+    <label>Phone :</label><br>
+    <input type="tel" placeholder="+91-xxxxxxxxxx"
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+    
+    <label>Shipping Address :</label><br>
+    <textarea rows="3" placeholder="Your Shipping Address" required
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;"></textarea>
+</fieldset>
+
+
+
+<!-- Product Section -->
+<fieldset style="border:1px solid #d0d0d0; padding:20px; border-radius:10px; margin-bottom:25px; background:#fafafa;">
+    <legend style="padding:0 10px; color:#34495e; font-weight:bold;">Products</legend>
+
+    <label>Category:</label><br>
+    <select required
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+        <option value="">-- Choose category --</option>
+        <option>Electronics</option>
+        <option>Clothing</option>
+        <option>Home & Kitchen</option>
+        <option>Books</option>
+        <option>Toys & Games</option>
+    </select>
+
+    <label>Product:</label><br>
+    <select required
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+        <option value="">-- Choose product --</option>
+        <option>Smartphone</option>
+        <option>Headphones</option>
+        <option>T-Shirt</option>
+        <option>Mug</option>
+        <option>Novel</option>
+    </select>
+
+    <label>Quantity:</label><br>
+    <input type="number" value="1" min="1" required
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+</fieldset>
+
+
+
+<!-- Addons -->
+<fieldset style="border:1px solid #d0d0d0; padding:20px; border-radius:10px; margin-bottom:25px; background:#fafafa;">
+    <legend style="padding:0 10px; color:#34495e; font-weight:bold;">Add-ons & Preferences</legend>
+
+    <label><input type="checkbox"> Gift Wrap</label><br>
+    <label><input type="checkbox"> Shipping Insurance</label><br>
+    <label><input type="checkbox"> Apply Coupon Code</label><br><br>
+
+    <input type="text" placeholder="Coupon code..."
+    style="width:100%; padding:10px; border-radius:8px; border:1px solid #bbb;">
+</fieldset>
+
+
+
+<!-- Shipping -->
+<fieldset style="border:1px solid #d0d0d0; padding:20px; border-radius:10px; margin-bottom:25px; background:#fafafa;">
+    <legend style="padding:0 10px; color:#34495e; font-weight:bold;">Shipping Speed</legend>
+
+    <label><input type="radio" name="shipping" checked> Standard (4–7 Days)</label><br>
+    <label><input type="radio" name="shipping"> Express (2–3 Days)</label><br>
+    <label><input type="radio" name="shipping"> Overnight (1 Day)</label><br>
+</fieldset>
+
+
+
+<!-- Payment -->
+<fieldset style="border:1px solid #d0d0d0; padding:20px; border-radius:10px; margin-bottom:25px; background:#fafafa;">
+    <legend style="padding:0 10px; color:#34495e; font-weight:bold;">Payment</legend>
+
+    <label>Payment Method:</label><br>
+    <select required
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+        <option value="">-- Choose payment --</option>
+        <option>Credit / Debit Card</option>
+        <option>UPI</option>
+        <option>Cash on Delivery</option>
+        <option>PayPal</option>
+    </select>
+
+    <label>Name on Card:</label><br>
+    <input type="text" placeholder="Name on card"
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+
+    <label>Card Number:</label><br>
+    <input type="text" placeholder="1234 5678 9012 3456"
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+
+    <label>Expiry (MM/YY):</label><br>
+    <input type="text" placeholder="MM/YY"
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+
+    <label>CVV:</label><br>
+    <input type="password" maxlength="4" placeholder="***"
+    style="width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #bbb;">
+</fieldset>
+
+
+
+<!-- Notes -->
+<fieldset style="border:1px solid #d0d0d0; padding:20px; border-radius:10px; background:#fafafa;">
+    <legend style="padding:0 10px; color:#34495e; font-weight:bold;">Order Notes</legend>
+
+    <textarea rows="4" placeholder="Write any special instructions here..."
+    style="width:100%; padding:10px; border-radius:8px; border:1px solid #bbb;"></textarea>
+</fieldset>
+
+<br>
+
+<!-- Buttons -->
+<button type="submit"
+style="width:48%; padding:12px; background:#3498db; border:none; color:white; border-radius:8px; font-size:16px; cursor:pointer; box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+    Place Order
+</button>
+
+<button type="reset" 
+style="width:48%; padding:12px; background:#e74c3c; border:none; color:white; border-radius:8px; font-size:16px; cursor:pointer; box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+    Reset
+</button>
+
+</form>
+
+<p style="margin-top:20px; font-size:13px; color:#555; text-align:center;">
+    Note: If you have any special instructions or delivery preferences, our team will take extra care!
+</p>
+
+</main>
+
+<footer style="text-align: center; color: #ffffff;"> © All right Reserved | Design By <b>Sakeeb Liam</b></footer>
+</body>
+
+
+</html>
